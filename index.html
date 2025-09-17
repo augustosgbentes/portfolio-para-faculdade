@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Augusto Bentes - Portfólio</title>
+
+    
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"
+    />
+
+     <link rel="stylesheet" href="css/style.css">
+  
+  </head>
+  <body>
+ 
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm" id="mainNavbar">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-primary fs-3" href="#home">Augusto Bentes</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto me-3">
+            <li class="nav-item">
+              <a class="nav-link smooth-scroll fw-semibold" href="#home">Início</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link smooth-scroll fw-semibold" href="#about">Sobre</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link smooth-scroll fw-semibold" href="#projects">Projetos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link smooth-scroll fw-semibold" href="#skills">Habilidades</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link smooth-scroll fw-semibold" href="#contact">Contato</a>
+            </li>
+          </ul>
+
+          <button
+            class="btn btn-outline-primary rounded-circle"
+            id="themeToggle"
+            style="width: 45px; height: 45px"
+          >
+            <i class="bi bi-moon-fill"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+
+    <main>
+     
+      <section
+        id="home"
+        class="bg-primary bg-gradient text-white"
+        style="padding-top: 120px; min-height: 100vh"
+      >
+        <div class="container h-100">
+          <div class="row align-items-center h-100">
+            <div class="col-lg-6 order-lg-1 order-2">
+              <h1 class="display-4 fw-bold mb-3 fade-in">
+                Olá, eu sou <span class="text-warning">Augusto Bentes</span>
+              </h1>
+              <h2 class="h3 mb-4 text-light fade-in">Desenvolvedor Front-end</h2>
+              <p class="lead mb-4 fade-in">
+                Estudante de Ciência da Computação apaixonado por criar experiências web incríveis e
+                interfaces intuitivas que conectam pessoas e tecnologia.
+              </p>
+              <div class="d-flex gap-3 flex-wrap fade-in">
+                <a href="#projects" class="btn btn-warning btn-lg smooth-scroll px-4">
+                  <i class="bi bi-code-slash me-2"></i>Ver Projetos
+                </a>
+                <a href="#contact" class="btn btn-outline-light btn-lg smooth-scroll px-4">
+                  <i class="bi bi-envelope me-2"></i>Contato
+                </a>
+              </div>
+            </div>
+            <div class="col-lg-6 order-lg-2 order-1 text-center mb-4 mb-lg-0">
+              <img
+                src="images/profile.jpg"
+                alt="Foto de perfil"
+                class="img-fluid rounded-circle profile-img shadow-lg border border-5 border-white"
+                style="max-width: 350px; width: 100%; height: 350px; object-fit: cover"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+   
+      <section id="about" class="py-5">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-8 text-center">
+              <h2 class="display-5 fw-bold mb-4 text-primary">Sobre Mim</h2>
+              <p class="lead mb-4">
+                Sou estudante de Ciência da Computação na Universidade de Fortaleza (UNIFOR), com
+                paixão por desenvolvimento web e tecnologias emergentes.
+              </p>
+              <p class="fs-5 mb-5 text-muted">
+                Atualmente no [X]º semestre, venho desenvolvendo projetos que demonstram minhas
+                habilidades em HTML5, CSS3 e JavaScript. Tenho interesse especial em desenvolvimento
+                front-end, UX/UI design e estou sempre buscando aprender novas tecnologias.
+              </p>
+            </div>
+          </div>
+
+    
+          <div class="row text-center">
+            <div class="col-md-4 mb-4">
+              <div class="card border-0 shadow-sm h-100 project-card">
+                <div class="card-body py-5">
+                  <h3 class="display-4 fw-bold text-primary mb-2">2+</h3>
+                  <p class="card-text text-muted fs-5">Anos de Estudo</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 mb-4">
+              <div class="card border-0 shadow-sm h-100 project-card">
+                <div class="card-body py-5">
+                  <h3 class="display-4 fw-bold text-primary mb-2">10+</h3>
+                  <p class="card-text text-muted fs-5">Projetos Desenvolvidos</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 mb-4">
+              <div class="card border-0 shadow-sm h-100 project-card">
+                <div class="card-body py-5">
+                  <h3 class="display-4 fw-bold text-primary mb-2">5+</h3>
+                  <p class="card-text text-muted fs-5">Tecnologias</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    
+      <section id="projects" class="py-5 bg-light">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h2 class="display-5 fw-bold text-primary">Meus Projetos</h2>
+            <p class="lead text-muted">Alguns dos trabalhos que desenvolvi</p>
+          </div>
+
+          <div class="row g-4">
+          
+            <div class="col-lg-4 col-md-6">
+              <article class="card h-100 shadow-sm border-0 project-card">
+                <img
+                  src="images/project1.jpg"
+                  class="card-img-top"
+                  alt="Projeto 1"
+                  style="height: 200px; object-fit: cover"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title fw-bold text-primary">Sistema de Gerenciamento</h5>
+                  <p class="card-text flex-grow-1">
+                    Sistema web para gerenciamento de tarefas desenvolvido com HTML5, CSS3 e
+                    JavaScript vanilla.
+                  </p>
+                  <div class="mb-3">
+                    <span class="badge bg-primary me-1 fs-6">HTML5</span>
+                    <span class="badge bg-primary me-1 fs-6">CSS3</span>
+                    <span class="badge bg-primary fs-6">JavaScript</span>
+                  </div>
+                  <div class="d-flex gap-2">
+                    <a href="#" class="btn btn-outline-primary btn-sm">
+                      <i class="bi bi-github me-1"></i>Código
+                    </a>
+                    <a href="#" class="btn btn-primary btn-sm">
+                      <i class="bi bi-eye me-1"></i>Demo
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+          
+            <div class="col-lg-4 col-md-6">
+              <article class="card h-100 shadow-sm border-0 project-card">
+                <img
+                  src="images/project2.jpg"
+                  class="card-img-top"
+                  alt="Projeto 2"
+                  style="height: 200px; object-fit: cover"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title fw-bold text-primary">Landing Page Responsiva</h5>
+                  <p class="card-text flex-grow-1">
+                    Landing page moderna e responsiva para uma empresa fictícia com animações CSS.
+                  </p>
+                  <div class="mb-3">
+                    <span class="badge bg-success me-1 fs-6">HTML5</span>
+                    <span class="badge bg-success me-1 fs-6">Bootstrap</span>
+                    <span class="badge bg-success fs-6">JavaScript</span>
+                  </div>
+                  <div class="d-flex gap-2">
+                    <a href="#" class="btn btn-outline-primary btn-sm">
+                      <i class="bi bi-github me-1"></i>Código
+                    </a>
+                    <a href="#" class="btn btn-primary btn-sm">
+                      <i class="bi bi-eye me-1"></i>Demo
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+          
+            <div class="col-lg-4 col-md-6">
+              <article class="card h-100 shadow-sm border-0 project-card">
+                <img
+                  src="images/project3.jpg"
+                  class="card-img-top"
+                  alt="Projeto 3"
+                  style="height: 200px; object-fit: cover"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title fw-bold text-primary">Calculadora Interativa</h5>
+                  <p class="card-text flex-grow-1">
+                    Calculadora funcional com interface moderna usando Bootstrap e operações
+                    matemáticas básicas.
+                  </p>
+                  <div class="mb-3">
+                    <span class="badge bg-warning me-1 fs-6">HTML5</span>
+                    <span class="badge bg-warning me-1 fs-6">Bootstrap</span>
+                    <span class="badge bg-warning fs-6">JavaScript</span>
+                  </div>
+                  <div class="d-flex gap-2">
+                    <a href="#" class="btn btn-outline-primary btn-sm">
+                      <i class="bi bi-github me-1"></i>Código
+                    </a>
+                    <a href="#" class="btn btn-primary btn-sm">
+                      <i class="bi bi-eye me-1"></i>Demo
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+      <section id="skills" class="py-5">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h2 class="display-5 fw-bold text-primary">Habilidades</h2>
+            <p class="lead text-muted">Tecnologias que domino</p>
+          </div>
+
+          <div class="row g-4">
+       
+            <div class="col-lg-4">
+              <div class="card h-100 border-0 shadow-sm project-card">
+                <div class="card-body">
+                  <h4 class="card-title text-primary mb-4">
+                    <i class="bi bi-code-slash me-2"></i>Front-end
+                  </h4>
+
+                  <div class="mb-4">
+                    <div class="d-flex justify-content-between mb-2">
+                      <span class="fw-semibold">HTML5</span>
+                      <span class="text-muted">90%</span>
+                    </div>
+                    <div class="progress" style="height: 10px">
+                      <div class="progress-bar bg-primary" style="width: 0%" data-skill="90"></div>
+                    </div>
+                  </div>
+
+                  <div class="mb-4">
+                    <div class="d-flex justify-content-between mb-2">
+                      <span class="fw-semibold">CSS3 / Bootstrap</span>
+                      <span class="text-muted">85%</span>
+                    </div>
+                    <div class="progress" style="height: 10px">
+                      <div class="progress-bar bg-primary" style="width: 0%" data-skill="85"></div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <div class="d-flex justify-content-between mb-2">
+                      <span class="fw-semibold">JavaScript</span>
+                      <span class="text-muted">80%</span>
+                    </div>
+                    <div class="progress" style="height: 10px">
+                      <div class="progress-bar bg-primary" style="width: 0%" data-skill="80"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+         
+            <div class="col-lg-4">
+              <div class="card h-100 border-0 shadow-sm project-card">
+                <div class="card-body">
+                  <h4 class="card-title text-success mb-4">
+                    <i class="bi bi-server me-2"></i>Back-end
+                  </h4>
+
+                  <div class="mb-4">
+                    <div class="d-flex justify-content-between mb-2">
+                      <span class="fw-semibold">Python</span>
+                      <span class="text-muted">75%</span>
+                    </div>
+                    <div class="progress" style="height: 10px">
+                      <div class="progress-bar bg-success" style="width: 0%" data-skill="75"></div>
+                    </div>
+                  </div>
+
+                  <div class="mb-4">
+                    <div class="d-flex justify-content-between mb-2">
+                      <span class="fw-semibold">Java</span>
+                      <span class="text-muted">70%</span>
+                    </div>
+                    <div class="progress" style="height: 10px">
+                      <div class="progress-bar bg-success" style="width: 0%" data-skill="70"></div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <div class="d-flex justify-content-between mb-2">
+                      <span class="fw-semibold">MySQL</span>
+                      <span class="text-muted">65%</span>
+                    </div>
+                    <div class="progress" style="height: 10px">
+                      <div class="progress-bar bg-success" style="width: 0%" data-skill="65"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          
+            <div class="col-lg-4">
+              <div class="card h-100 border-0 shadow-sm project-card">
+                <div class="card-body">
+                  <h4 class="card-title text-warning mb-4">
+                    <i class="bi bi-tools me-2"></i>Ferramentas
+                  </h4>
+
+                  <div class="mb-4">
+                    <div class="d-flex justify-content-between mb-2">
+                      <span class="fw-semibold">Git / GitHub</span>
+                      <span class="text-muted">85%</span>
+                    </div>
+                    <div class="progress" style="height: 10px">
+                      <div class="progress-bar bg-warning" style="width: 0%" data-skill="85"></div>
+                    </div>
+                  </div>
+
+                  <div class="mb-4">
+                    <div class="d-flex justify-content-between mb-2">
+                      <span class="fw-semibold">VS Code</span>
+                      <span class="text-muted">90%</span>
+                    </div>
+                    <div class="progress" style="height: 10px">
+                      <div class="progress-bar bg-warning" style="width: 0%" data-skill="90"></div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <div class="d-flex justify-content-between mb-2">
+                      <span class="fw-semibold">Figma</span>
+                      <span class="text-muted">60%</span>
+                    </div>
+                    <div class="progress" style="height: 10px">
+                      <div class="progress-bar bg-warning" style="width: 0%" data-skill="60"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+     
+      <section id="contact" class="py-5 bg-light">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h2 class="display-5 fw-bold text-primary">Entre em Contato</h2>
+            <p class="lead text-muted">Vamos trabalhar juntos!</p>
+          </div>
+
+          <div class="row g-4">
+          
+            <div class="col-lg-6">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="card-body p-4">
+                  <h4 class="mb-4 text-primary">Informações de Contato</h4>
+                  <p class="text-muted mb-4 fs-5">
+                    Estou sempre aberto a novas oportunidades e projetos interessantes.
+                  </p>
+
+                  <div class="d-flex align-items-center mb-4">
+                    <div
+                      class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3"
+                      style="width: 50px; height: 50px"
+                    >
+                      <i class="bi bi-envelope-fill fs-5"></i>
+                    </div>
+                    <div>
+                      <h6 class="mb-1 fw-bold">Email</h6>
+                      <p class="text-muted mb-0">seuemail@email.com</p>
+                    </div>
+                  </div>
+
+                  <div class="d-flex align-items-center mb-4">
+                    <div
+                      class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3"
+                      style="width: 50px; height: 50px"
+                    >
+                      <i class="bi bi-telephone-fill fs-5"></i>
+                    </div>
+                    <div>
+                      <h6 class="mb-1 fw-bold">Telefone</h6>
+                      <p class="text-muted mb-0">(85) 99999-9999</p>
+                    </div>
+                  </div>
+
+                  <div class="d-flex align-items-center mb-4">
+                    <div
+                      class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3"
+                      style="width: 50px; height: 50px"
+                    >
+                      <i class="bi bi-geo-alt-fill fs-5"></i>
+                    </div>
+                    <div>
+                      <h6 class="mb-1 fw-bold">Localização</h6>
+                      <p class="text-muted mb-0">Fortaleza, CE</p>
+                    </div>
+                  </div>
+
+               
+                  <div class="d-flex gap-3">
+                    <a href="#" class="btn btn-outline-primary">
+                      <i class="bi bi-github me-1"></i> GitHub
+                    </a>
+                    <a href="#" class="btn btn-outline-primary">
+                      <i class="bi bi-linkedin me-1"></i> LinkedIn
+                    </a>
+                    <a href="#" class="btn btn-outline-primary">
+                      <i class="bi bi-instagram me-1"></i> Instagram
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+       
+            <div class="col-lg-6">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="card-body p-4">
+                  <h4 class="mb-4 text-primary">Enviar Mensagem</h4>
+                  <form id="contactForm">
+                    <div class="row g-3">
+                      <div class="col-md-6">
+                        <label for="name" class="form-label fw-semibold">Nome</label>
+                        <input
+                          type="text"
+                          class="form-control form-control-lg"
+                          id="name"
+                          name="name"
+                          required
+                        />
+                      </div>
+                      <div class="col-md-6">
+                        <label for="email" class="form-label fw-semibold">Email</label>
+                        <input
+                          type="email"
+                          class="form-control form-control-lg"
+                          id="email"
+                          name="email"
+                          required
+                        />
+                      </div>
+                      <div class="col-12">
+                        <label for="subject" class="form-label fw-semibold">Assunto</label>
+                        <input
+                          type="text"
+                          class="form-control form-control-lg"
+                          id="subject"
+                          name="subject"
+                          required
+                        />
+                      </div>
+                      <div class="col-12">
+                        <label for="message" class="form-label fw-semibold">Mensagem</label>
+                        <textarea
+                          class="form-control form-control-lg"
+                          id="message"
+                          name="message"
+                          rows="5"
+                          required
+                        ></textarea>
+                      </div>
+                      <div class="col-12">
+                        <button type="submit" class="btn btn-primary btn-lg w-100">
+                          <i class="bi bi-send me-2"></i>Enviar Mensagem
+                        </button>
+                      </div>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+  
+    <footer class="bg-dark text-white py-4">
+      <div class="container">
+        <div class="text-center">
+          <p class="mb-2">&copy; 2024 Augusto Bentes. Todos os direitos reservados.</p>
+          <p class="mb-0 text-muted">Desenvolvido com ❤️ para a disciplina T242 - UNIFOR</p>
+        </div>
+      </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+    <script src="js/script.js"></script>
+  </body>
+</html>

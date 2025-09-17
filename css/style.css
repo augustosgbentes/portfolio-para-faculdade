@@ -1,0 +1,61 @@
+  html {
+        scroll-behavior: smooth;
+      }
+
+      
+      [data-theme='dark'] {
+        background-color: #1a1a1a !important;
+        color: #ffffff !important;
+      }
+      [data-theme='dark'] .navbar-light {
+        background-color: #2d2d2d !important;
+      }
+      [data-theme='dark'] .navbar-light .navbar-brand,
+      [data-theme='dark'] .navbar-light .nav-link {
+        color: #ffffff !important;
+      }
+      [data-theme='dark'] .card {
+        background-color: #2d2d2d !important;
+        border-color: #404040 !important;
+        color: #ffffff !important;
+      }
+      [data-theme='dark'] .bg-light {
+        background-color: #2d2d2d !important;
+      }
+      [data-theme='dark'] .text-muted {
+        color: #adb5bd !important;
+      }
+      [data-theme='dark'] .form-control {
+        background-color: #2d2d2d !important;
+        border-color: #404040 !important;
+        color: #ffffff !important;
+      }
+
+     
+      .fade-in {
+        animation: fadeIn 0.8s ease-in;
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .profile-img {
+        transition: transform 0.3s ease;
+      }
+      .profile-img:hover {
+        transform: scale(1.05);
+      }
+
+      .project-card {
+        transition: transform 0.3s ease;
+      }
+      .project-card:hover {
+        transform: translateY(-5px);
+      }
